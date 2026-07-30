@@ -23,7 +23,7 @@ Insurance companies generate large volumes of policy and claim data, making it d
 
 -Build an interactive dashboard for quick business insights.
 
-4. . Import data to MSSQL database
+4.  Import data to MSSQL database
 
   - Prepare csv file 
   - Create database in MSSQL server
@@ -31,6 +31,7 @@ Insurance companies generate large volumes of policy and claim data, making it d
   - Get data from SQL server 
 
 5.  Dataset
+
 The dataset contains insurance policy records with fields including:
 
 
@@ -67,7 +68,7 @@ The dataset contains insurance policy records with fields including:
 
 -Active\Inactive 
 
-6.  Dashboard Features
+6. Dashboard Features
 
 
 -Executive KPI Dashboard
@@ -100,7 +101,7 @@ The dataset contains insurance policy records with fields including:
 
 These KPIs summarize premium, coverage, claims, policy activity, and claim distribution across policy types.
 
-6. Data Overview
+7. Data Overview
 
 Provides detailed policy-level information including:
 
@@ -118,7 +119,8 @@ Provides detailed policy-level information including:
 
 The overview page displays transaction-level insurance records with policy, customer, premium, claim, coverage, and status fields.
 
-7.  Tools & Technologies
+8. Tools & Technologies
+
 -Power BI Desktop
 
 -Power Query
@@ -129,7 +131,7 @@ The overview page displays transaction-level insurance records with policy, cust
 
 -Interactive Visualizations
 
-8.  Key Business Insights
+9. Key Business Insights
 
 *Identified total premium amount (5.98M)  
 
@@ -149,7 +151,7 @@ The overview page displays transaction-level insurance records with policy, cust
 
 *By Drill through Filter the page 2 filtered based on policy type field. 
 
-9.  Future Enhancements
+10. Future Enhancements
 + Claim Approval Rate Analysis
 
 + Monthly Premium Trends
