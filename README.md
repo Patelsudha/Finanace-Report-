@@ -25,10 +25,10 @@ Insurance companies generate large volumes of policy and claim data, making it d
 
 4. . Import data to MSSQL database
 
-1. Prepare csv file 
-2. Create database in MSSQL server
-3. import csv file into SQL server (by import flat file)
-4.Get data from SQL server 
+  - Prepare csv file 
+  - Create database in MSSQL server
+  - import csv file into SQL server (by import flat file)
+  - Get data from SQL server 
 
 5.  Dataset
 The dataset contains insurance policy records with fields including:
